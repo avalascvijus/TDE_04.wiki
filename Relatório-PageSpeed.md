@@ -16,11 +16,10 @@ Este relatório destaca os resultados obtidos após análises de desempenho do s
 - **Rastreamento e Indexação**: Links não rastreáveis podem impedir que os mecanismos de busca indexem corretamente as páginas do site.
 
 ### Boas Práticas
+![image](https://github.com/avalascvijus/TDE_04/assets/106261340/c9af6b9e-2a13-4683-b20a-62adbb6155b8)
 - **Erros no Console**: Existem erros registrados no console do navegador que podem indicar problemas subjacentes a serem resolvidos.
 
 ## Pontos Positivos
-
-![image](https://github.com/avalascvijus/TDE_04/assets/106261340/c9af6b9e-2a13-4683-b20a-62adbb6155b8)
 
 - **Performance Geral**: O site recebeu uma nota alta em 'Práticas Recomendadas', o que indica que, de modo geral, o site está bem otimizado.
 - **Boas Práticas Adotadas**: Apesar de alguns erros, as práticas recomendadas para o desempenho geral do site são altamente positivas, com uma pontuação de 91/100.
